@@ -8,3 +8,15 @@
 4. Appened data from another csv file into the delta table
 5. Appended data from multiple csv files at once into the delta table
 6. Extra: Read all the csv files in the volume in a dataframe
+
+### Tasks done in the silver_layer branch notebook
+
+1. Cleaned the data
+2. Standardized the data types
+3. Removed nulls and invalids
+4. Created the silver table
+
+### Tasks done in the gold_layer branch notebook
+
+1. Grouped status of orders by their count
+2. Created the gold table
